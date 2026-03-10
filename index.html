@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yasemin ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#ff9a9e,#ff4d6d);
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+/* Giriş ekranı */
+
+#intro{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#ff4d6d;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:10;
+animation:fadeOut 3s forwards;
+animation-delay:3s;
+}
+
+#intro h1{
+font-size:40px;
+animation:zoom 2s infinite alternate;
+}
+
+@keyframes zoom{
+from{transform:scale(1);}
+to{transform:scale(1.2);}
+}
+
+@keyframes fadeOut{
+to{
+opacity:0;
+visibility:hidden;
+}
+}
+
+/* Ana içerik */
+
+.container{
+margin-top:60px;
+}
+
+h1{
+font-size:45px;
+}
+
+img{
+width:200px;
+height:200px;
+object-fit:cover;
+border-radius:50%;
+border:6px solid white;
+box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+button{
+margin-top:25px;
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:15px;
+background:white;
+color:#ff4d6d;
+cursor:pointer;
+}
+
+#mesaj{
+display:none;
+max-width:600px;
+margin:30px auto;
+font-size:20px;
+}
+
+/* Kalpler */
+
+.heart{
+position:absolute;
+font-size:20px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-10vh);}
+100%{transform:translateY(110vh);}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Giriş animasyonu -->
+<div id="intro">
+<h1>❤️ Yasemin için hazırlandı ❤️</h1>
+<p>SÜPRİZZZ...</p>
+</div>
+
+<div class="container">
+
+<h1>Yasemin ❤️</h1>
+
+<img src="c:\Users\erdal\OneDrive\Resimler\IMG_3023.JPG">
+
+<div>
+<button onclick="goster()">Sana Bir Mesajım Var 💌</button>
+</div>
+
+<div id="mesaj">
+Yasemin,
+
+Belki bu satırlar bir ekranda yazıyor ama bilmeni isterim ki her kelimesi kalbimden geliyor Seni tanıdığım günden beri hayatım sanki başka bir renge büründü Daha önce fark etmediğim güzellikleri seninle görmeye başladım. Bir gülüşünle bütün günüm güzelleşiyor, bir mesajın bile içimde kocaman bir mutluluk bırakıyor.
+
+Bazen düşünüyorum da insan gerçekten birine bu kadar bağlanabilir mi diye Sonra aklıma sen geliyorsun ve cevabımı buluyorum. Çünkü sen benim için sadece sevdiğim biri değilsin aynı zamanda huzurum, mutluluğum ve en güzel hayalimsin. Yanımda olduğunda dünya daha güzel, daha anlamlı geliyor.
+
+Seninle konuşmak, seninle gülmek, seninle vakit geçirmek benim için dünyanın en değerli şeylerinden biri. Belki her zaman mükemmel değilim, belki bazen hata yapıyorum ama kalbimin en doğru bildiği şey şu: Seni çok seviyorum.
+
+İyi ki hayatıma girdin Yasemin. İyi ki varsın. Ve bil ki kalbimde senin yerin her zaman çok özel olacak.
+
+Seni çok seviyorum. ❤️
+</div>
+
+</div>
+
+<script>
+
+function goster(){
+document.getElementById("mesaj").style.display="block";
+}
+
+/* Kalpler */
+
+function kalp(){
+const heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(3+Math.random()*5)+"s";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},5000);
+}
+
+setInterval(kalp,300);
+
+</script>
+
+</body>
+</html>
